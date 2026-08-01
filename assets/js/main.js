@@ -6,7 +6,7 @@ document.addEventListener('DOMContentLoaded', () => {
         .then(data => {
             painting_list = data;
 
-            // Increased Featured Works to 9 items
+            // Increased Featured Works 
             const highlightContainer = document.getElementById('highlight-gallery');
             if (highlightContainer) {
                 renderGallery(painting_list.slice(0, 12), highlightContainer);

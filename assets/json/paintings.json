@@ -2,7 +2,7 @@
     {
         "id": 1,
         "title": "Gà cồ đen",
-        "filename": "assets/img/TranhNgang/gacoden.jpg",
+        "filename": "assets/img/paintings/gacoden.jpg",
         "size": "A3",
         "year": 2025,
         "material": "Màu nước",
@@ -11,7 +11,7 @@
     {
         "id": 2,
         "title": "Chào xuân Ất Tỵ",
-        "filename": "assets/img/TranhNgang/chaoxuanatty.jpg",
+        "filename": "assets/img/paintings/chaoxuanatty.jpg",
         "size": "60 x 80",
         "year": 2025,
         "material": "Acrylic",
@@ -20,7 +20,7 @@
     {
         "id": 3,
         "title": "Tịnh Biên An Giang",
-        "filename": "assets/img/TranhNgang/tinhbienangiang.jpg",
+        "filename": "assets/img/paintings/tinhbienangiang.jpg",
         "size": "60 x 80",
         "year": 2024,
         "material": "Sơn dầu",
@@ -29,7 +29,7 @@
     {
         "id": 4,
         "title": "Trái thơm",
-        "filename": "assets/img/TranhNgang/traithom.jpg",
+        "filename": "assets/img/paintings/traithom.jpg",
         "size": "50 x 60",
         "year": 2024,
         "material": "Sơn dầu",
@@ -38,7 +38,7 @@
     {
         "id": 5,
         "title": "Cam sành",
-        "filename": "assets/img/TranhNgang/camsanh.jpg",
+        "filename": "assets/img/paintings/camsanh.jpg",
         "size": "30 x 40",
         "year": 2024,
         "material": "Sơn dầu",
@@ -47,7 +47,7 @@
     {
         "id": 6,
         "title": "Mộc Mạc",
-        "filename": "assets/img/TranhNgang/mocmac.jpg",
+        "filename": "assets/img/paintings/mocmac.jpg",
         "size": "30 x 40",
         "year": 2023,
         "material": "Sơn dầu",
@@ -56,7 +56,7 @@
     {
         "id": 7,
         "title": "Chuyển mùa",
-        "filename": "assets/img/TranhNgang/chuyenmua.jpg",
+        "filename": "assets/img/paintings/chuyenmua.jpg",
         "size": "70 x 90",
         "year": 2023,
         "material": "Sơn dầu",
@@ -65,7 +65,7 @@
     {
         "id": 8,
         "title": "Hoa sen",
-        "filename": "assets/img/TranhNgang/hoasen.jpg",
+        "filename": "assets/img/paintings/hoasen.jpg",
         "size": "50 x 60",
         "year": 2023,
         "material": "Sơn dầu",
@@ -74,7 +74,7 @@
     {
         "id": 9,
         "title": "Chào xuân",
-        "filename": "assets/img/TranhNgang/chaoxuan.jpg",
+        "filename": "assets/img/paintings/chaoxuan.jpg",
         "size": "30 x 50",
         "year": 2022,
         "material": "Sơn dầu",
@@ -83,7 +83,7 @@
     {
         "id": 10,
         "title": "Gà cồ kiển",
-        "filename": "assets/img/TranhNgang/gacokien.jpg",
+        "filename": "assets/img/paintings/gacokien.jpg",
         "size": "30 x 40",
         "year": 2022,
         "material": "Sơn dầu",
@@ -92,7 +92,7 @@
     {
         "id": 11,
         "title": "Nhạn và ô",
-        "filename": "assets/img/TranhNgang/nhanvao.jpg",
+        "filename": "assets/img/paintings/nhanvao.jpg",
         "size": "50 x 60",
         "year": 2022,
         "material": "Sơn dầu",
@@ -101,7 +101,7 @@
     {
         "id": 12,
         "title": "Nét đẹp dũng khí",
-        "filename": "assets/img/TranhNgang/netdepdungkhi.jpg",
+        "filename": "assets/img/paintings/netdepdungkhi.jpg",
         "size": "60 x 80",
         "year": 2021,
         "material": "Sơn dầu",
@@ -110,7 +110,7 @@
     {
         "id": 13,
         "title": "Nhớ đồng",
-        "filename": "assets/img/TranhNgang/nhodong.jpg",
+        "filename": "assets/img/paintings/nhodong.jpg",
         "size": "80 x 120",
         "year": 2021,
         "material": "Acrylic",
@@ -119,7 +119,7 @@
     {
         "id": 14,
         "title": "Hoa hồng phấn",
-        "filename": "assets/img/TranhNgang/hoahongphan.jpg",
+        "filename": "assets/img/paintings/hoahongphan.jpg",
         "size": "50 x 50",
         "year": 2021,
         "material": "Acrylic",
@@ -128,7 +128,7 @@
     {
         "id": 15,
         "title": "Cập nhật thời sự",
-        "filename": "assets/img/TranhNgang/capnhatthoisu.jpg",
+        "filename": "assets/img/paintings/capnhatthoisu.jpg",
         "size": "60 x 80",
         "year": 2021,
         "material": "Sơn dầu",
@@ -137,7 +137,7 @@
     {
         "id": 16,
         "title": "Tìm kiếm trí thức",
-        "filename": "assets/img/TranhNgang/timkiemtrithuc.jpg",
+        "filename": "assets/img/paintings/timkiemtrithuc.jpg",
         "size": "70 x 70",
         "year": 2020,
         "material": "Sơn dầu",
@@ -146,7 +146,7 @@
     {
         "id": 17,
         "title": "Góc vườn quê",
-        "filename": "assets/img/TranhNgang/gocvuonque.jpg",
+        "filename": "assets/img/paintings/gocvuonque.jpg",
         "size": "80 x 80",
         "year": 2023,
         "material": "Sơn dầu",
@@ -155,7 +155,7 @@
     {
         "id": 18,
         "title": "Giao lộ ngày mới",
-        "filename": "assets/img/TranhNgang/giaolongaymoi.jpg",
+        "filename": "assets/img/paintings/giaolongaymoi.jpg",
         "size": "120 x 100",
         "year": 2023,
         "material": "Sơn dầu",
@@ -164,7 +164,7 @@
     {
         "id": 19,
         "title": "Hoa xuân bến Bình Đông",
-        "filename": "assets/img/TranhNgang/hoaxuanbenbinhdong.jpg",
+        "filename": "assets/img/paintings/hoaxuanbenbinhdong.jpg",
         "size": "110 x 160",
         "year": 2023,
         "material": "Sơn dầu",
@@ -173,7 +173,7 @@
     {
         "id": 20,
         "title": "Chung sức chống dịch Covid-19",
-        "filename": "assets/img/TranhNgang/chungsucchongdichcovid19.jpg",
+        "filename": "assets/img/paintings/chungsucchongdichcovid19.jpg",
         "size": "110 x 160",
         "year": 2021,
         "material": "Acrylic",
@@ -182,7 +182,7 @@
     {
         "id": 21,
         "title": "Giữ gìn sạch xanh kênh rạch",
-        "filename": "assets/img/TranhNgang/giuginsachxanhkenhrach.jpg",
+        "filename": "assets/img/paintings/giuginsachxanhkenhrach.jpg",
         "size": "100 x 150",
         "year": 2022,
         "material": "Sơn dầu",
@@ -191,7 +191,7 @@
     {
         "id": 22,
         "title": "Hoa lan",
-        "filename": "assets/img/TranhDoc/hoalan.jpg",
+        "filename": "assets/img/paintings/hoalan.jpg",
         "size": "50 x 30",
         "year": 2025,
         "material": "Sơn dầu",
@@ -200,7 +200,7 @@
     {
         "id": 23,
         "title": "Nguồn sáng",
-        "filename": "assets/img/TranhDoc/nguonsang.jpg",
+        "filename": "assets/img/paintings/nguonsang.jpg",
         "size": "50 x 50",
         "year": 2004,
         "material": "In khắc thạch cao",
@@ -209,7 +209,7 @@
     {
         "id": 24,
         "title": "Gà cồ",
-        "filename": "assets/img/TranhDoc/gaco.jpg",
+        "filename": "assets/img/paintings/gaco.jpg",
         "size": "40 x 40",
         "year": 2024,
         "material": "Sơn dầu",
@@ -218,7 +218,7 @@
     {
         "id": 25,
         "title": "Quy luật sinh tồn",
-        "filename": "assets/img/TranhDoc/quyluatsinhton.jpg",
+        "filename": "assets/img/paintings/quyluatsinhton.jpg",
         "size": "60 x 50",
         "year": 2023,
         "material": "Sơn dầu",
@@ -227,7 +227,7 @@
     {
         "id": 26,
         "title": "Gia đình Mèo",
-        "filename": "assets/img/TranhDoc/giadinhmeo.jpg",
+        "filename": "assets/img/paintings/giadinhmeo.jpg",
         "size": "90 x 110",
         "year": 2022,
         "material": "Sơn dầu",
@@ -236,7 +236,7 @@
     {
         "id": 27,
         "title": "Tần tảo mưu sinh",
-        "filename": "assets/img/TranhDoc/tantaomuusinh.jpg",
+        "filename": "assets/img/paintings/tantaomuusinh.jpg",
         "size": "80 x 60",
         "year": 2022,
         "material": "Acrylic",
@@ -245,7 +245,7 @@
     {
         "id": 28,
         "title": "Mẹt trứng",
-        "filename": "assets/img/TranhDoc/mettrung.jpg",
+        "filename": "assets/img/paintings/mettrung.jpg",
         "size": "30 x 30",
         "year": 2022,
         "material": "Sơn dầu",
@@ -254,7 +254,7 @@
     {
         "id": 29,
         "title": "Hoa ly vàng",
-        "filename": "assets/img/TranhDoc/hoalyvang.jpg",
+        "filename": "assets/img/paintings/hoalyvang.jpg",
         "size": "60 x 50",
         "year": 2022,
         "material": "Acrylic",
@@ -263,7 +263,7 @@
     {
         "id": 30,
         "title": "Thanh âm còn vọng",
-        "filename": "assets/img/TranhDoc/thanhamconvong.jpg",
+        "filename": "assets/img/paintings/thanhamconvong.jpg",
         "size": "70 x 70",
         "year": 2022,
         "material": "Sơn dầu",
@@ -272,7 +272,7 @@
     {
         "id": 31,
         "title": "Hoa hồng trắng",
-        "filename": "assets/img/TranhDoc/hoahongtrang.jpg",
+        "filename": "assets/img/paintings/hoahongtrang.jpg",
         "size": "40 x 40",
         "year": 2022,
         "material": "Sơn dầu",
@@ -281,7 +281,7 @@
     {
         "id": 32,
         "title": "Cà phê sáng",
-        "filename": "assets/img/TranhDoc/caphesang.jpg",
+        "filename": "assets/img/paintings/caphesang.jpg",
         "size": "80 x 60",
         "year": 2022,
         "material": "Acrylic",
@@ -290,7 +290,7 @@
     {
         "id": 33,
         "title": "Tĩnh vật",
-        "filename": "assets/img/TranhDoc/tinhvat.jpg",
+        "filename": "assets/img/paintings/tinhvat.jpg",
         "size": "50 x 40",
         "year": 2021,
         "material": "Acrylic",
@@ -299,10 +299,397 @@
     {
         "id": 34,
         "title": "Hoa hồng nhung",
-        "filename": "assets/img/TranhDoc/hoahongnhung.jpg",
+        "filename": "assets/img/paintings/hoahongnhung.jpg",
         "size": "80 x 80",
         "year": 2023,
         "material": "Sơn dầu",
+        "type": "vertical"
+    },
+    {
+        "id": 35,
+        "title": "Ngã tư Lê Duẩn",
+        "filename": "assets/img/paintings/ngatuleduan.jpg",
+        "size": "30 x 42",
+        "year": 2023,
+        "material": "Bút sắt",
+        "type": "vertical"
+    },
+    {
+        "id": 36,
+        "title": "Ngã tư Hoàng Minh Giám",
+        "filename": "assets/img/paintings/ngatuhoangminhgiam.jpg",
+        "size": "30 x 42",
+        "year": 2023,
+        "material": "Bút sắt",
+        "type": "vertical"
+    },
+    {
+        "id": 37,
+        "title": "Uống trà",
+        "filename": "assets/img/paintings/uongtra.jpg",
+        "size": "30 x 20",
+        "year": 2013,
+        "material": "Sơn dầu",
+        "type": "vertical"
+    },
+    {
+        "id": 38,
+        "title": "Ngã ba Chú Ía",
+        "filename": "assets/img/paintings/ngabachuia.jpg",
+        "size": "30 x 42",
+        "year": 2023,
+        "material": "Bút sắt",
+        "type": "vertical"
+    },
+    {
+        "id": 39,
+        "title": "Việt Nam Quốc Tự",
+        "filename": "assets/img/paintings/vietnamquoctu.jpg",
+        "size": "30 x 42",
+        "year": 2023,
+        "material": "Bút sắt",
+        "type": "vertical"
+    },
+    {
+        "id": 40,
+        "title": "Chùa Pháp Hoa",
+        "filename": "assets/img/paintings/chuaphaphoa.jpg",
+        "size": "30 x 42",
+        "year": 2023,
+        "material": "Bút sắt",
+        "type": "vertical"
+    },
+    {
+        "id": 41,
+        "title": "Vạn Thọ Cổ Tự",
+        "filename": "assets/img/paintings/vanthocotu.jpg",
+        "size": "30 x 42",
+        "year": 2023,
+        "material": "Bút sắt",
+        "type": "vertical"
+    },
+    {
+        "id": 42,
+        "title": "Cầu Trần Khánh Dư",
+        "filename": "assets/img/paintings/cautrankhanhdu.jpg",
+        "size": "30 x 42",
+        "year": 2023,
+        "material": "Bút sắt",
+        "type": "vertical"
+    },
+    {
+        "id": 43,
+        "title": "Cầu Thị Nghè",
+        "filename": "assets/img/paintings/cauthinghe.jpg",
+        "size": "30 x 42",
+        "year": 2023,
+        "material": "Bút sắt",
+        "type": "vertical"
+    },
+    {
+        "id": 44,
+        "title": "Cầu Bông",
+        "filename": "assets/img/paintings/caubong.jpg",
+        "size": "30 x 42",
+        "year": 2023,
+        "material": "Bút sắt",
+        "type": "vertical"
+    },
+    {
+        "id": 45,
+        "title": "Cây Sọ Khỉ",
+        "filename": "assets/img/paintings/caysokhi.jpg",
+        "size": "30 x 42",
+        "year": 2023,
+        "material": "Bút sắt",
+        "type": "vertical"
+    },
+    {
+        "id": 46,
+        "title": "Bờ kênh Đôi, Q.8",
+        "filename": "assets/img/paintings/bokenhdoiq8.jpg",
+        "size": "A4",
+        "year": 2025,
+        "material": "Bút sắt",
+        "type": "vertical"
+    },
+    {
+        "id": 47,
+        "title": "Khơi nguồn cảm xúc",
+        "filename": "assets/img/paintings/khoinguoncamxuc.jpg",
+        "size": "30 x 30",
+        "year": 2021,
+        "material": "Acrylic",
+        "type": "vertical"
+    },
+    {
+        "id": 48,
+        "title": "Tình thương bản năng",
+        "filename": "assets/img/paintings/tinhthuongbannang.jpg",
+        "size": "40 x 60",
+        "year": 2022,
+        "material": "Acrylic",
+        "type": "vertical"
+    },
+    {
+        "id": 49,
+        "title": "Thực và ảo",
+        "filename": "assets/img/paintings/thucvaao.jpg",
+        "size": "38 x 27",
+        "year": 2021,
+        "material": "Bột màu",
+        "type": "vertical"
+    },
+    {
+        "id": 50,
+        "title": "Đình Thông Tây Hội",
+        "filename": "assets/img/paintings/dinhthongtayhoi.jpg",
+        "size": "70 x 50",
+        "year": 2022,
+        "material": "Màu nước",
+        "type": "vertical"
+    },
+    {
+        "id": 51,
+        "title": "Vạn Thọ Cổ Tự",
+        "filename": "assets/img/paintings/vanthocotumau.jpg",
+        "size": "20 x 30",
+        "year": 2022,
+        "material": "Màu nước",
+        "type": "vertical"
+    },
+    {
+        "id": 52,
+        "title": "Bạch Mai",
+        "filename": "assets/img/paintings/bachmai.jpg",
+        "size": "40 x 30",
+        "year": 2022,
+        "material": "Sơn dầu",
+        "type": "vertical"
+    },
+    {
+        "id": 53,
+        "title": "Thanh âm hòa điệu",
+        "filename": "assets/img/paintings/thanhamhoadieu.jpg",
+        "size": "100 x 110",
+        "year": 2023,
+        "material": "Acrylic",
+        "type": "vertical"
+    },
+    {
+        "id": 54,
+        "title": "Múa rồng",
+        "filename": "assets/img/paintings/muarong.jpg",
+        "size": "90 x 140",
+        "year": 2023,
+        "material": "Sơn dầu",
+        "type": "vertical"
+    },
+    {
+        "id": 55,
+        "title": "Phố Nguyễn Huệ",
+        "filename": "assets/img/paintings/phonguyenhue.jpg",
+        "size": "50 x 70",
+        "year": 2023,
+        "material": "Màu nước",
+        "type": "vertical"
+    },
+    {
+        "id": 56,
+        "title": "Quả dưa hấu",
+        "filename": "assets/img/paintings/quaduahau.jpg",
+        "size": "30 x 40",
+        "year": 2024,
+        "material": "Sơn dầu",
+        "type": "vertical"
+    },
+    {
+        "id": 57,
+        "title": "Tôm nướng",
+        "filename": "assets/img/paintings/tomnuong.jpg",
+        "size": "25 x 25",
+        "year": 2024,
+        "material": "Acrylic",
+        "type": "vertical"
+    },
+    {
+        "id": 58,
+        "title": "Góc Trương Định",
+        "filename": "assets/img/paintings/goctruongdinh.jpg",
+        "size": "A5",
+        "year": 2024,
+        "material": "Màu nước",
+        "type": "vertical"
+    },
+    {
+        "id": 59,
+        "title": "Chùa Vạn Linh - An Giang",
+        "filename": "assets/img/paintings/chuavanlinhangiang.jpg",
+        "size": "100 x 130",
+        "year": 2024,
+        "material": "Acrylic",
+        "type": "vertical"
+    },
+    {
+        "id": 60,
+        "title": "Gà cồ đen",
+        "filename": "assets/img/paintings/gacoden82025.jpg",
+        "size": "27 x 35",
+        "year": 2025,
+        "material": "Sơn dầu",
+        "type": "vertical"
+    },
+    {
+        "id": 61,
+        "title": "Bên bờ kênh Đôi",
+        "filename": "assets/img/paintings/benbokenhdoi.jpg",
+        "size": "25 x 50",
+        "year": 2025,
+        "material": "Sơn dầu",
+        "type": "vertical"
+    },
+    {
+        "id": 62,
+        "title": "Hoa Lan",
+        "filename": "assets/img/paintings/hoalan4025.jpg",
+        "size": "40 x 25",
+        "year": 2025,
+        "material": "Sơn dầu",
+        "type": "vertical"
+    },
+    {
+        "id": 63,
+        "title": "Tĩnh vật hoa quả",
+        "filename": "assets/img/paintings/tinhvathoaqua.jpg",
+        "size": "50 x 60",
+        "year": 2025,
+        "material": "Sơn dầu",
+        "type": "vertical"
+    },
+    {
+        "id": 64,
+        "title": "Ngựa",
+        "filename": "assets/img/paintings/ngua.jpg",
+        "size": "27 x 35",
+        "year": 2025,
+        "material": "Sơn dầu",
+        "type": "vertical"
+    },
+    {
+        "id": 65,
+        "title": "Đẹp đôi",
+        "filename": "assets/img/paintings/depdoi.jpg",
+        "size": "60 x 70",
+        "year": 2026,
+        "material": "Sơn dầu",
+        "type": "vertical"
+    },
+    {
+        "id": 66,
+        "title": "Nhà ven kênh",
+        "filename": "assets/img/paintings/nhavenkenh.jpg",
+        "size": "A4",
+        "year": 2021,
+        "material": "Màu nước",
+        "type": "vertical"
+    },
+    {
+        "id": 67,
+        "title": "Ngựa phi nước đại",
+        "filename": "assets/img/paintings/nguaphinuocdai.jpg",
+        "size": "40 x 60",
+        "year": 2026,
+        "material": "Sơn dầu",
+        "type": "vertical"
+    },
+    {
+        "id": 68,
+        "title": "Đồng hành",
+        "filename": "assets/img/paintings/donghanh.jpg",
+        "size": "28 x 38",
+        "year": 2026,
+        "material": "Màu nước",
+        "type": "vertical"
+    },
+    {
+        "id": 69,
+        "title": "Gà cồ kiến lai nòi",
+        "filename": "assets/img/paintings/gacokienlainoi.jpg",
+        "size": "19 x 28",
+        "year": 2026,
+        "material": "Màu nước",
+        "type": "vertical"
+    },
+    {
+        "id": 70,
+        "title": "Xuân Bính Ngọ",
+        "filename": "assets/img/paintings/xuanbinhngo.jpg",
+        "size": "100 x 100",
+        "year": 2026,
+        "material": "Sơn dầu",
+        "type": "vertical"
+    },
+    {
+        "id": 71,
+        "title": "Chim bồ câu",
+        "filename": "assets/img/paintings/chimbocau.jpg",
+        "size": "50 x 60",
+        "year": 2023,
+        "material": "Sơn dầu",
+        "type": "vertical"
+    },
+    {
+        "id": 72,
+        "title": "Nắng trong vườn",
+        "filename": "assets/img/paintings/nangtrongvuon.jpg",
+        "size": "80 x 120",
+        "year": 2026,
+        "material": "Sơn dầu",
+        "type": "vertical"
+    },
+    {
+        "id": 73,
+        "title": "Cảng Quy Nhơn",
+        "filename": "assets/img/paintings/cangquynhon.jpg",
+        "size": "A3",
+        "year": 2025,
+        "material": "Màu nước",
+        "type": "vertical"
+    },
+    {
+        "id": 74,
+        "title": "Núi Cấm - An Giang",
+        "filename": "assets/img/paintings/nuicamangiang.jpg",
+        "size": "100 x 200",
+        "year": 2024,
+        "material": "Sơn dầu",
+        "type": "vertical"
+    },
+    {
+        "id": 75,
+        "title": "Cảng Quy Nhơn",
+        "filename": "assets/img/paintings/cangquynhon4065.jpg",
+        "size": "40 x 65",
+        "year": 2026,
+        "material": "Màu nước",
+        "type": "vertical"
+    },
+    {
+        "id": 76,
+        "title": "Thuyền đánh cá cảng Quy Nhơn",
+        "filename": "assets/img/paintings/thuyendanhcacangquynhon.jpg",
+        "size": "40 x 75",
+        "year": 2026,
+        "material": "Màu nước",
+        "type": "vertical"
+    },
+    {
+        "id": 77,
+        "title": " ",
+        "filename": "assets/img/paintings/121.jpg",
+        "size": "",
+        "year": 0,
+        "material": "",
         "type": "vertical"
     }
 ]
