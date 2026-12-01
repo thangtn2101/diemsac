@@ -328,6 +328,7 @@ main {
 }
 
 .gallery-item {
+  display: block;
   break-inside: avoid;
   margin-bottom: 2.5rem;
   position: relative;
@@ -358,7 +359,7 @@ main {
   padding: 2.5rem;
 }
 
-.gallery-item:hover .gallery-item__overlay {
+.gallery-item:is(:hover, :focus-visible) .gallery-item__overlay {
   opacity: 1;
 }
 
@@ -381,8 +382,8 @@ main {
   transition-delay: 0.1s;
 }
 
-.gallery-item:hover .gallery-item__title,
-.gallery-item:hover .gallery-item__subtitle {
+.gallery-item:is(:hover, :focus-visible) .gallery-item__title,
+.gallery-item:is(:hover, :focus-visible) .gallery-item__subtitle {
   transform: translateY(0);
 }
 
@@ -500,7 +501,7 @@ main {
   overflow-y: auto;
 }
 
-.canvas-info-container h1 {
+#canvasTitle {
   font-size: 2.5rem;
   margin-bottom: 2rem;
   color: #FFF;
@@ -862,7 +863,7 @@ html.no-scroll {
 }
 
 /*=============== ANIMATION CLASSES ===============*/
-.reveal-up {
+.has-scroll-reveal .reveal-up {
   opacity: 0;
   transform: translateY(50px);
   transition: all 1s cubic-bezier(0.25, 1, 0.5, 1);
@@ -873,7 +874,7 @@ html.no-scroll {
   transform: translateY(0);
 }
 
-.reveal-left {
+.has-scroll-reveal .reveal-left {
   opacity: 0;
   transform: translateX(-60px);
   transition: all 1s cubic-bezier(0.25, 1, 0.5, 1);
@@ -884,7 +885,7 @@ html.no-scroll {
   transform: translateX(0);
 }
 
-.reveal-right {
+.has-scroll-reveal .reveal-right {
   opacity: 0;
   transform: translateX(60px);
   transition: all 1s cubic-bezier(0.25, 1, 0.5, 1);
@@ -895,7 +896,7 @@ html.no-scroll {
   transform: translateX(0);
 }
 
-.reveal-zoom {
+.has-scroll-reveal .reveal-zoom {
   opacity: 0;
   transform: scale(0.85);
   transition: all 1s cubic-bezier(0.25, 1, 0.5, 1);
@@ -1344,4 +1345,12 @@ html.no-scroll {
     padding: 0.8rem;
     font-size: 0.9rem;
   }
+}
+#captchaStatus:empty {
+  display: none;
+}
+
+.contact-form button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
 }

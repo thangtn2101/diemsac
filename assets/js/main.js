@@ -1,36 +1,41 @@
 let painting_list = [];
 
 document.addEventListener('DOMContentLoaded', () => {
+    const gallery = document.querySelector('#highlight-gallery, #full-gallery');
+    initScrollReveal();
+
+    if (!gallery) return;
+
     fetch('./assets/json/paintings.json')
         .then(response => response.json())
         .then(data => {
             painting_list = data;
 
-            // Increased Featured Works 
-            const highlightContainer = document.getElementById('highlight-gallery');
-            if (highlightContainer) {
-                renderGallery(painting_list.slice(0, 12), highlightContainer);
-                initScrollReveal(); 
-            }
-
-            const fullGalleryContainer = document.getElementById('full-gallery');
-            if (fullGalleryContainer) {
-                renderGallery(painting_list, fullGalleryContainer);
-                initScrollReveal();
+            if (!gallery.querySelector('[data-painting-id]')) {
+                renderGallery(gallery.id === 'highlight-gallery' ? data.slice(0, 12) : data, gallery);
+                initScrollReveal(gallery);
             }
         })
         .catch(error => console.error("Error loading paintings:", error));
 
-    initScrollReveal();
+    gallery.addEventListener('click', (event) => {
+        const link = event.target.closest('[data-painting-id]');
+        const id = Number(link?.dataset.paintingId);
+        if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey ||
+            event.shiftKey || event.altKey || !painting_list.some(painting => painting.id === id)) return;
+        event.preventDefault();
+        openCanvas(id);
+    });
 });
 
 function renderGallery(paintings, container) {
     container.innerHTML = '';
     paintings.forEach((painting, index) => {
-        const item = document.createElement('div');
+        const item = document.createElement('a');
         const delayClass = `delay-${(index % 3) * 100 + 100}`; 
         item.className = `gallery-item reveal-zoom ${delayClass}`;
-        item.onclick = () => openCanvas(painting.id);
+        item.href = painting.filename;
+        item.dataset.paintingId = painting.id;
         
         item.innerHTML = `
             <img src="${painting.filename}" alt="${painting.title}" loading="lazy">
@@ -49,7 +54,9 @@ function openCanvas(id) {
     const painting = painting_list.find(p => p.id === id);
     if (!painting) return;
 
-    document.getElementById("canvasImage").src = painting.filename;
+    const image = document.getElementById("canvasImage");
+    image.src = painting.filename;
+    image.alt = painting.title;
     document.getElementById("canvasTitle").textContent = painting.title;
     document.getElementById("canvasSize").textContent = painting.size || "N/A";
     document.getElementById("canvasYear").textContent = painting.year || "N/A";
@@ -66,6 +73,8 @@ function closeCanvas() {
     const popupEl = document.getElementById("canvasPopup");
     
     // Nếu đang ở chế độ xem toàn màn hình (mobile)
+    if (!popupEl) return;
+
     if (popupEl.classList.contains("fullscreen-mode")) {
         // Chỉ thoát chế độ fullscreen, trở về canvas bình thường
         popupEl.classList.remove("fullscreen-mode");
@@ -94,9 +103,12 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 });
 
-function initScrollReveal() {
-    const revealElements = document.querySelectorAll('.reveal-up, .reveal-left, .reveal-right, .reveal-zoom');
+function initScrollReveal(container = document) {
+    const revealElements = container.querySelectorAll('.reveal-up, .reveal-left, .reveal-right, .reveal-zoom');
     
+    if (!('IntersectionObserver' in window)) return;
+    document.documentElement.classList.add('has-scroll-reveal');
+
     const observer = new IntersectionObserver((entries, obs) => {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
@@ -149,58 +161,93 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 });
 
-// Hàm gửi email
-function sendEmail(event) {
+const captchaContainer = document.getElementById('contactCaptcha');
+const captchaSiteKey = captchaContainer?.dataset.sitekey;
+let captchaWidget;
+
+if (captchaContainer) {
+    document.getElementById('submitBtn').disabled = false;
+    if (captchaSiteKey) {
+        setCaptchaStatus('Đang tải CAPTCHA…');
+        const script = document.createElement('script');
+        window.renderContactCaptcha = () => {
+            captchaWidget = grecaptcha.render(captchaContainer, {
+                sitekey: captchaSiteKey,
+                size: captchaContainer.clientWidth < 304 ? 'compact' : 'normal',
+                callback: () => {
+                    setCaptchaStatus('');
+                },
+                'expired-callback': () => setCaptchaStatus('Xác minh đã hết hạn. Vui lòng xác minh lại.'),
+                'error-callback': () => setCaptchaStatus('Không thể xác minh. Vui lòng kiểm tra kết nối rồi tải lại trang.'),
+            });
+            setCaptchaStatus('Vui lòng hoàn thành xác minh để gửi tin nhắn.');
+        };
+        script.src = 'https://www.google.com/recaptcha/api.js?onload=renderContactCaptcha&render=explicit&hl=vi';
+        script.onerror = () => setCaptchaStatus('Không tải được CAPTCHA. Vui lòng tải lại trang hoặc liên hệ trực tiếp.');
+        document.head.appendChild(script);
+    } else {
+        setCaptchaStatus('CAPTCHA chưa được cấu hình. Vui lòng liên hệ qua điện thoại hoặc email.');
+    }
+}
+
+function setCaptchaStatus(message) {
+    document.getElementById('captchaStatus').textContent = message;
+}
+
+async function sendEmail(event) {
     event.preventDefault();
 
-    const emailInput = document.getElementById("email");
-    const emailError = document.getElementById("emailError");
-    const emailValue = emailInput.value;
-
-    // Chạy hàm Validate
+    const form = event.currentTarget;
+    const emailInput = document.getElementById('email');
+    const emailError = document.getElementById('emailError');
+    const emailValue = emailInput.value.trim();
     const validation = validateEmailOrPhone(emailValue);
-
-    // Nếu không hợp lệ -> Báo lỗi và dừng việc gửi
     if (!validation.isValid) {
-        emailInput.classList.add("input-error");
+        emailInput.classList.add('input-error');
         emailError.textContent = validation.message;
-        emailError.style.display = "block";
-        return; 
+        emailError.style.display = 'block';
+        emailInput.focus();
+        return;
     }
 
-    // Nếu hợp lệ -> Tiến hành gửi mail
-    const submitBtn = document.getElementById("submitBtn");
-    const originalBtnText = submitBtn.innerText;
-    
-    submitBtn.innerText = "Đang gửi...";
-    submitBtn.style.opacity = "0.7";
+    const submitBtn = document.getElementById('submitBtn');
+    if (submitBtn.disabled) return;
+    if (captchaWidget === undefined) {
+        setCaptchaStatus(captchaSiteKey
+            ? 'CAPTCHA chưa sẵn sàng. Vui lòng tải lại trang hoặc liên hệ trực tiếp.'
+            : 'CAPTCHA chưa được cấu hình. Vui lòng liên hệ qua điện thoại hoặc email.');
+        return;
+    }
+    const token = grecaptcha.getResponse(captchaWidget);
+    if (!token) {
+        setCaptchaStatus('Vui lòng hoàn thành xác minh để gửi tin nhắn.');
+        return;
+    }
+
+    const originalBtnText = submitBtn.textContent;
+    submitBtn.textContent = 'Đang gửi...';
     submitBtn.disabled = true;
 
-    // Dùng EmailJS để gửi
-    emailjs.send("service_u43d1tp", "template_ag3jlko", {
-        cus_name: document.getElementById("name").value,
-        cus_email: emailValue.trim(),
-        message: document.getElementById("message").value,
-    })
-    .then(function(response) {
-        submitBtn.innerText = originalBtnText;
-        submitBtn.style.opacity = "1";
-        submitBtn.disabled = false;
+    try {
+        await emailjs.send('service_u43d1tp', 'template_ag3jlko', {
+            cus_name: document.getElementById('name').value,
+            cus_email: emailValue,
+            message: document.getElementById('message').value,
+            'g-recaptcha-response': token,
+        }, { publicKey: 'FRDPJnoDQPA7Q2tEy' });
 
-        document.getElementById("contactForm").style.display = "none";
-        document.getElementById("successMessage").style.display = "flex";
-        
-        document.getElementById("contactForm").reset(); 
-    }, function(error) {
-        submitBtn.innerText = originalBtnText;
-        submitBtn.style.opacity = "1";
+        form.reset();
+        form.style.display = 'none';
+        document.getElementById('successMessage').style.display = 'flex';
+    } catch (error) {
+        form.style.display = 'none';
+        document.getElementById('errorMessage').style.display = 'flex';
+    } finally {
+        submitBtn.textContent = originalBtnText;
         submitBtn.disabled = false;
-
-        document.getElementById("contactForm").style.display = "none";
-        document.getElementById("errorMessage").style.display = "flex";
-        
-        console.log("FAILED...", error);
-    });
+        setCaptchaStatus('Vui lòng xác minh lại trước khi gửi.');
+        grecaptcha.reset(captchaWidget);
+    }
 }
 
 // Hàm để nút "Thử lại" hoạt động
@@ -221,4 +268,18 @@ navToggle.addEventListener('click', () => {
     navList.classList.toggle('show-menu');
     navToggle.querySelector('i').classList.toggle('ri-menu-line');
     navToggle.querySelector('i').classList.toggle('ri-close-line');
+});
+
+/*=============== BROWSER SHORTCUTS ===============*/
+document.addEventListener('keydown', (event) => {
+    const key = event.key.toLowerCase();
+    const modifier = event.ctrlKey || event.metaKey;
+    const inspectShortcut = modifier && (event.shiftKey || event.altKey) && ['i', 'j', 'c', 'k'].includes(key);
+    if (key === 'f12' || (modifier && key === 'u') || inspectShortcut) {
+        event.preventDefault();
+    }
+});
+
+document.addEventListener('contextmenu', (event) => {
+    if (!event.target.closest('input, textarea, [contenteditable]')) event.preventDefault();
 });
